@@ -39,7 +39,33 @@ corpus-frequency and common-use gates (Jiten frequency ranks + JMdict
 `ke_pri`/`re_pri` markers); rare-kanji forms (JMdict `rK`/`oK`/`iK`/`sK`
 tags) and archaic words are excluded.
 
-## strokes/strokes_n5.json … strokes_n2.json, strokes_n1_idx.json + strokes_n1_p0..p3.json, components/components_n5.json … components_n1.json
+## kanji_words.json
+
+Reverse kanji→word index ("this kanji is used in these words"): the 10 most
+common words containing each of the app's kanji (kanji-containing entries
+up to 9 characters; 2,192 kanji / 20,814 words). Derived from
+**JMdict/EDICT** — © Electronic Dictionary Research and Development Group —
+used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Ranking uses the **Jiten** global frequency list (© Jiten,
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) with JMdict
+`ke_pri` marks as fallback — both are build-time signals only: no frequency
+values appear in the file, only selection decisions informed by them. The
+file carries the same ShareAlike obligation as the other JMdict-derived
+files.
+
+## similarKanjiData.js
+
+Look-alike ("easily confused") kanji groups. Derived from **Kanji
+Database** — the "Derived Kanji Data" `similar-kanji.tsv` from
+<https://kanji-db.com/data> (IDS-derived look-alike pairs, 22,331 rows;
+the raw TSV is vendored in the private app repository, byte-identical to
+the published source) — © kanji-db.com — used under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Attribution as requested by the source: *"Kanji Database (kanji-db.com),
+Derived Kanji Data, CC BY-SA 4.0, https://kanji-db.com/data"*. The derived
+groups inherit the ShareAlike obligation.
+
+## strokes/strokes_n5.json … strokes_n2.json, strokes_n1.json, strokes_n1_idx.json + strokes_n1_p0..p3.json, components/components_n5.json … components_n1.json
 
 Derived from **KanjiVG** (<http://kanjivg.tagaini.net/>) — © Ulrich Apel —
 used under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
@@ -47,7 +73,9 @@ used under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 converted to JSON arrays per kanji; the N1 set is split into an index +
 four parts exactly as the app lazy-loads it (the parts are a byte-level
 split of one merged map — concatenate the part objects to recover the
-single file). `components/*` are decomposition equations derived from
+single file). `strokes/strokes_n1.json` is that merged single-file version,
+published alongside the lazy-load splits because the app ships both.
+`components/*` are decomposition equations derived from
 KanjiVG stroke-group structure (e.g. 験 = ⾭ + 馬). NOT copied verbatim: only
 path data / group ids are kept; the SVG documents, attributes, and
 structure are dropped; only JLPT kanji are included.
@@ -56,7 +84,7 @@ structure are dropped; only JLPT kanji are included.
 
 Indonesian translation overlay: `m` maps 5,205 English kanji meanings
 (KANJIDIC2-derived glosses, the same strings used as keys in the app) to
-Indonesian, `w` maps 3,960 example words to Indonesian glosses of their
+Indonesian, `w` maps 3,988 example words to Indonesian glosses of their
 JMdict senses, and `k` (added r81b) holds per-kanji overrides — 99 kanji
 where a single English head word must gloss differently on that kanji
 (e.g. 現/本 "present" → "saat ini" vs 供呈奉献 → "menyerahkan"). Translating copyrighted glosses creates an adaptation, so
@@ -106,6 +134,12 @@ for `conduct`; 町 "blok (kota)" for `block`; 番順 "giliran" for `turn`;
 削翼葉 `plane`; 権稜 `power`; 揺 "menggoyangkan" for `rock`; 儀治王司宰掌監尺綜
 `rule`; 尽 "mengabdi" for `serve`; 域 "tahap" for `stage`; 丁井村街
 `town/street`; 表譜 "tabel" / 案 "meja" for `table`; 草識 `write`.
+
+**2026-12-11 sync:** `w` grows 3,960 → 3,988 — 28 new example-word glosses
+covering the words added by the example/sentence re-selection (e.g. 運転手
+"pengemudi", 正解 "jawaban benar", 転がる "berguling", 修理, 壊す, 染める,
+滅びる, 円滑, 砕く, 集団, 団体, 姿勢, 含む, 触れる …). `m` and `k` are
+unchanged since r81b.
 
 ## manifest.json
 

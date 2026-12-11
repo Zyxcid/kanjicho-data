@@ -346,11 +346,6 @@
         "kana": "ホン",
         "romaji": "hon",
         "type": "on"
-      },
-      {
-        "kana": "もと",
-        "romaji": "moto",
-        "type": "kun"
       }
     ]
   },
@@ -399,7 +394,7 @@
   {
     "kanji": "長",
     "jlpt_level": "N5",
-    "unit": "N5-U1",
+    "unit": "N5-U2",
     "order_index": 10,
     "readings": {
       "on": [
@@ -438,7 +433,7 @@
   {
     "kanji": "出",
     "jlpt_level": "N5",
-    "unit": "N5-U1",
+    "unit": "N5-U2",
     "order_index": 11,
     "readings": {
       "on": [
@@ -488,7 +483,7 @@
   {
     "kanji": "三",
     "jlpt_level": "N5",
-    "unit": "N5-U1",
+    "unit": "N5-U2",
     "order_index": 12,
     "readings": {
       "on": [
@@ -528,7 +523,7 @@
   {
     "kanji": "時",
     "jlpt_level": "N5",
-    "unit": "N5-U1",
+    "unit": "N5-U2",
     "order_index": 13,
     "readings": {
       "on": [
@@ -565,7 +560,7 @@
   {
     "kanji": "行",
     "jlpt_level": "N5",
-    "unit": "N5-U1",
+    "unit": "N5-U2",
     "order_index": 14,
     "readings": {
       "on": [
@@ -852,7 +847,7 @@
   {
     "kanji": "五",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 20,
     "readings": {
       "on": [
@@ -888,7 +883,7 @@
   {
     "kanji": "間",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 21,
     "readings": {
       "on": [
@@ -929,7 +924,7 @@
   {
     "kanji": "上",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 22,
     "readings": {
       "on": [
@@ -992,7 +987,7 @@
   {
     "kanji": "東",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 23,
     "readings": {
       "on": [
@@ -1026,7 +1021,7 @@
   {
     "kanji": "四",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 24,
     "readings": {
       "on": [
@@ -1066,7 +1061,7 @@
   {
     "kanji": "今",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 25,
     "readings": {
       "on": [
@@ -1102,7 +1097,7 @@
   {
     "kanji": "金",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 26,
     "readings": {
       "on": [
@@ -1144,7 +1139,7 @@
   {
     "kanji": "九",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 27,
     "readings": {
       "on": [
@@ -1173,8 +1168,8 @@
         "type": "on"
       },
       {
-        "kana": "ここの.つ",
-        "romaji": "kokonotsu",
+        "kana": "ここの",
+        "romaji": "kokono",
         "type": "kun"
       }
     ]
@@ -1182,7 +1177,7 @@
   {
     "kanji": "入",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 28,
     "readings": {
       "on": [
@@ -1228,7 +1223,7 @@
   {
     "kanji": "学",
     "jlpt_level": "N5",
-    "unit": "N5-U2",
+    "unit": "N5-U3",
     "order_index": 29,
     "readings": {
       "on": [
@@ -1264,7 +1259,7 @@
   {
     "kanji": "高",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 30,
     "readings": {
       "on": [
@@ -1308,7 +1303,7 @@
   {
     "kanji": "円",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 31,
     "readings": {
       "on": [
@@ -1343,8 +1338,8 @@
         "type": "on"
       },
       {
-        "kana": "まる",
-        "romaji": "maru",
+        "kana": "まる.い",
+        "romaji": "marui",
         "type": "kun"
       }
     ]
@@ -1352,7 +1347,7 @@
   {
     "kanji": "子",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 32,
     "readings": {
       "on": [
@@ -1396,7 +1391,7 @@
   {
     "kanji": "外",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 33,
     "readings": {
       "on": [
@@ -1440,7 +1435,7 @@
   {
     "kanji": "八",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 34,
     "readings": {
       "on": [
@@ -1472,13 +1467,18 @@
         "kana": "やっ.つ",
         "romaji": "yattsu",
         "type": "kun"
+      },
+      {
+        "kana": "ハチ",
+        "romaji": "hachi",
+        "type": "on"
       }
     ]
   },
   {
     "kanji": "六",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 35,
     "readings": {
       "on": [
@@ -1520,7 +1520,7 @@
   {
     "kanji": "下",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 36,
     "readings": {
       "on": [
@@ -1582,7 +1582,7 @@
   {
     "kanji": "来",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 37,
     "readings": {
       "on": [
@@ -1632,7 +1632,7 @@
   {
     "kanji": "気",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 38,
     "readings": {
       "on": [
@@ -1668,7 +1668,7 @@
   {
     "kanji": "小",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U4",
     "order_index": 39,
     "readings": {
       "on": [
@@ -1709,7 +1709,7 @@
   {
     "kanji": "七",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U5",
     "order_index": 40,
     "readings": {
       "on": [
@@ -1747,7 +1747,7 @@
   {
     "kanji": "山",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U5",
     "order_index": 41,
     "readings": {
       "on": [
@@ -1783,7 +1783,7 @@
   {
     "kanji": "話",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U5",
     "order_index": 42,
     "readings": {
       "on": [
@@ -1820,7 +1820,7 @@
   {
     "kanji": "女",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U5",
     "order_index": 43,
     "readings": {
       "on": [
@@ -1861,7 +1861,7 @@
   {
     "kanji": "北",
     "jlpt_level": "N5",
-    "unit": "N5-U3",
+    "unit": "N5-U5",
     "order_index": 44,
     "readings": {
       "on": [
@@ -1895,7 +1895,7 @@
   {
     "kanji": "午",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U5",
     "order_index": 45,
     "readings": {
       "on": [
@@ -1921,18 +1921,13 @@
         "kana": "ゴ",
         "romaji": "go",
         "type": "on"
-      },
-      {
-        "kana": "うま",
-        "romaji": "uma",
-        "type": "kun"
       }
     ]
   },
   {
     "kanji": "百",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U5",
     "order_index": 46,
     "readings": {
       "on": [
@@ -1957,18 +1952,13 @@
         "kana": "ヒャク",
         "romaji": "hyaku",
         "type": "on"
-      },
-      {
-        "kana": "もも",
-        "romaji": "momo",
-        "type": "kun"
       }
     ]
   },
   {
     "kanji": "書",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U5",
     "order_index": 47,
     "readings": {
       "on": [
@@ -2005,7 +1995,7 @@
   {
     "kanji": "先",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U5",
     "order_index": 48,
     "readings": {
       "on": [
@@ -2045,7 +2035,7 @@
   {
     "kanji": "名",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U5",
     "order_index": 49,
     "readings": {
       "on": [
@@ -2085,7 +2075,7 @@
   {
     "kanji": "川",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 50,
     "readings": {
       "on": [
@@ -2121,7 +2111,7 @@
   {
     "kanji": "千",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 51,
     "readings": {
       "on": [
@@ -2155,7 +2145,7 @@
   {
     "kanji": "水",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 52,
     "readings": {
       "on": [
@@ -2190,7 +2180,7 @@
   {
     "kanji": "半",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 53,
     "readings": {
       "on": [
@@ -2228,7 +2218,7 @@
   {
     "kanji": "男",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 54,
     "readings": {
       "on": [
@@ -2266,7 +2256,7 @@
   {
     "kanji": "西",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 55,
     "readings": {
       "on": [
@@ -2305,7 +2295,7 @@
   {
     "kanji": "電",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 56,
     "readings": {
       "on": [
@@ -2331,7 +2321,7 @@
   {
     "kanji": "校",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 57,
     "readings": {
       "on": [
@@ -2363,7 +2353,7 @@
   {
     "kanji": "語",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 58,
     "readings": {
       "on": [
@@ -2401,7 +2391,7 @@
   {
     "kanji": "土",
     "jlpt_level": "N5",
-    "unit": "N5-U4",
+    "unit": "N5-U6",
     "order_index": 59,
     "readings": {
       "on": [
@@ -2440,7 +2430,7 @@
   {
     "kanji": "木",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 60,
     "readings": {
       "on": [
@@ -2479,7 +2469,7 @@
   {
     "kanji": "聞",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 61,
     "readings": {
       "on": [
@@ -2519,7 +2509,7 @@
   {
     "kanji": "食",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 62,
     "readings": {
       "on": [
@@ -2562,7 +2552,7 @@
   {
     "kanji": "車",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 63,
     "readings": {
       "on": [
@@ -2596,7 +2586,7 @@
   {
     "kanji": "何",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 64,
     "readings": {
       "on": [
@@ -2620,11 +2610,6 @@
     "stroke_count": 7,
     "primary_readings": [
       {
-        "kana": "カ",
-        "romaji": "ka",
-        "type": "on"
-      },
-      {
         "kana": "なに",
         "romaji": "nani",
         "type": "kun"
@@ -2634,7 +2619,7 @@
   {
     "kanji": "南",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 65,
     "readings": {
       "on": [
@@ -2670,7 +2655,7 @@
   {
     "kanji": "万",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 66,
     "readings": {
       "on": [
@@ -2696,18 +2681,13 @@
         "kana": "マン",
         "romaji": "man",
         "type": "on"
-      },
-      {
-        "kana": "よろず",
-        "romaji": "yorozu",
-        "type": "kun"
       }
     ]
   },
   {
     "kanji": "毎",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 67,
     "readings": {
       "on": [
@@ -2738,7 +2718,7 @@
   {
     "kanji": "白",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 68,
     "readings": {
       "on": [
@@ -2778,7 +2758,7 @@
   {
     "kanji": "天",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U7",
     "order_index": 69,
     "readings": {
       "on": [
@@ -2818,7 +2798,7 @@
   {
     "kanji": "母",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U8",
     "order_index": 70,
     "readings": {
       "on": [
@@ -2854,7 +2834,7 @@
   {
     "kanji": "火",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U8",
     "order_index": 71,
     "readings": {
       "on": [
@@ -2892,7 +2872,7 @@
   {
     "kanji": "右",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U8",
     "order_index": 72,
     "readings": {
       "on": [
@@ -2928,7 +2908,7 @@
   {
     "kanji": "読",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U8",
     "order_index": 73,
     "readings": {
       "on": [
@@ -2968,7 +2948,7 @@
   {
     "kanji": "友",
     "jlpt_level": "N5",
-    "unit": "N5-U5",
+    "unit": "N5-U8",
     "order_index": 74,
     "readings": {
       "on": [
@@ -3002,7 +2982,7 @@
   {
     "kanji": "左",
     "jlpt_level": "N5",
-    "unit": "N5-U6",
+    "unit": "N5-U8",
     "order_index": 75,
     "readings": {
       "on": [
@@ -3038,7 +3018,7 @@
   {
     "kanji": "休",
     "jlpt_level": "N5",
-    "unit": "N5-U6",
+    "unit": "N5-U8",
     "order_index": 76,
     "readings": {
       "on": [
@@ -3079,7 +3059,7 @@
   {
     "kanji": "父",
     "jlpt_level": "N5",
-    "unit": "N5-U6",
+    "unit": "N5-U8",
     "order_index": 77,
     "readings": {
       "on": [
@@ -3113,7 +3093,7 @@
   {
     "kanji": "雨",
     "jlpt_level": "N5",
-    "unit": "N5-U6",
+    "unit": "N5-U8",
     "order_index": 78,
     "readings": {
       "on": [
